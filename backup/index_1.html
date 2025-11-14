@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ILRMS | Government of Assam</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="apple-touch-icon" href="assets/img/favicon.png">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fonts/css/font-awesome.css">
+    <link rel="stylesheet" href="assets/css/jquery.bxslider.css">
+	<script src="assets/js/bootstrap.bundle.min.js"></script>
+     <script src="assets/js/jquery.min.js"></script>
+      <script src="assets/js/jquery.bxslider.min.js"></script>
+       </head>
+<body>
+<div class="modal fade" id="myModal12" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <h4 class="modal-title"><i class="fa fa-exclamation-circle"></i>&nbsp; Please Select Your District Name</h4>
+        </div>
+        <div class="modal-body">
+          <div class="panel" style="margin-top:0px">                                                   
+                    <div class="panel-body">
+                        <div class="form-group">
+                            <div class='col-lg-12'>
+                                <label for="exampleInputEmail1" class='green_label'>Select District</label>
+                                <div class="form-search search-only">
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class='col-lg-12 loader' style="display:none; height: 200px;">
+                                <center><label id="lol" for="exampleInputEmail1" style="color:red;"></label></center>
+                                <img src="http://10.177.0.34/dharitree/images/loading-bar.gif" width="100%">
+                            </div>
+                            <div class='col-lg-12 button_s' style="display: block; height: 200px;">
+                                <center><label id="lol1" for="exampleInputEmail1" style="color:red;"></label></center>
+                                <center><button type="button" class="btn btn-default uni_text" onclick="go_submit()" style="margin-top:30%">Proceed</button></center>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+      </div>
+
+    </div>
+</div>
+<script>
+    $(document).ready(function () {
+        $('#myModal12').modal('show');
+    });
+</script>
+<script>
+$('.button_s').hide();
+$('#distr').change(function () {
+    $('.button_s').hide();
+    var data = document.getElementById('distr').value;
+	$('#lol').html('Loading '+ data +' Database');
+    $('#lol1').html(data + ' Database Loaded Successfuly');
+    $('.loader').show();
+    $(".loader").delay(3000).fadeOut(300);
+    $(".button_s").delay(3200).fadeIn(300);
+});
+
+function go_submit()
+{
+    var database = document.getElementById('distr').value;
+	if(database == 'Kokrajhar')
+    {
+        window.location = "http://10.177.0.34/kokrajhar/";
+    }
+	if(database == 'Dhubri')
+    {
+        window.location = "http://10.177.0.34/dhubri/";
+    }
+	if(database == 'Goalpara')
+    {
+        window.location = "http://10.177.0.34/goalpara/";
+    }
+	if(database == 'Barpeta')
+    {
+        window.location = "http://10.177.0.34/barpeta/";
+    }
+	if(database == 'Nalbari')
+    {
+        window.location = "http://10.177.0.34/nalbari/";
+    }
+	if(database == 'Kamrup')
+    {
+        window.location = "http://10.177.0.34/kamrup/";
+    }
+	if(database == 'Darrang')
+    {
+        window.location = "http://10.177.0.34/darrang/";
+    }
+	if(database == 'Sonitpur')
+    {
+        window.location = "http://10.177.0.34/sonitpur/";
+    }
+	if(database == 'Lakhimpur')
+    {
+        window.location = "http://10.177.0.34/lakhimpur/";
+    }
+	if(database == 'Bongaigaon')
+    {
+        window.location = "http://10.177.0.34/bongaigaon/";
+    }
+	if(database == 'Golaghat')
+    {
+        window.location = "http://10.177.0.34/golaghat/";
+    }
+	if(database == 'Jorhat')
+    {
+        window.location = "http://10.177.0.34/jorhat/";
+    }
+	if(database == 'Sibsagar')
+    {
+        window.location = "http://10.177.0.34/sibsagar/";
+    }
+	if(database == 'Dibrugarh')
+    {
+        window.location = "http://10.177.0.34/dibrugarh/";
+    }
+	if(database == 'Tinsukia')
+    {
+        window.location = "http://10.177.0.34/tinsukia/";
+    }
+	if(database == 'Karimganj')
+    {
+        window.location = "http://10.177.0.34/karimganj/";
+    }
+	if(database == 'Hailakandi')
+    {
+        window.location = "http://10.177.0.34/hailakandi/";
+    }
+	if(database == 'Cachar')
+    {
+        window.location = "http://10.177.0.34/cachar/";
+    }
+    if(database == 'KamrupMetro')
+    {
+        window.location = "http://10.177.0.34/kamrupmetro/";
+    }
+	if(database == 'Dhemaji')
+    {
+        window.location = "http://10.177.0.34/dhemaji/";
+    }
+	if(database == 'Udalguri')
+    {
+        window.location = "http://10.177.0.34/udalguri/";
+    }
+	if(database == 'Morigaon')
+    {
+        window.location = "http://10.177.0.34/morigaon/";
+    }
+	if(database == 'Nagaon')
+    {
+        window.location = "http://10.177.0.34/nagaon/";
+    }
+	if(database == 'Majuli')
+    {
+        window.location = "http://10.177.0.34/majuli/";
+    }
+	if(database == 'Charaideo')
+    {
+        window.location = "http://10.177.0.34/charaideo/";
+    }
+	if(database == 'Biswanath')
+    {
+        window.location = "http://10.177.0.34/biswanath/";
+    }
+	if(database == 'Hojai')
+    {
+        window.location = "http://10.177.0.34/hojai/";
+    }
+	if(database == 'Chirang')
+    {
+        window.location = "http://10.177.0.34/chirang/";
+    }
+	if(database == 'SouthSalmara')
+    {
+        window.location = "http://10.177.0.34/southsalmara/";
+    }
+}
+</script>
+<style type="text/css">
+    .btn{margin-bottom: 10px; align:center}
+    .div_text_shadow 
+    {
+        color: rgb(255, 255, 255);
+        font-size: 21px;
+        text-shadow: rgb(46, 46, 46) 0px 4px 5px;
+        text-align:center;
+        margin-top:22px;
+    }
+    .fixedBtn{
+        width:350px;
+        height:80px;
+    }
+    .smalll{font-size:15px; color:#fff}
+
+</style>
+
+
+</body>
+
+</html>
